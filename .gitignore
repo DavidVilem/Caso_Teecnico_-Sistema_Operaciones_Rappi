@@ -1,0 +1,41 @@
+# --- Secretos ---
+.env
+.env.example
+*.env.local
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Datos sensibles (no subir a repos públicos) ---
+data/raw/*.xlsx
+data/raw/*.csv
+data/processed/
+
+# --- Reportes generados ---
+reports/*.html
+reports/*.pdf
+reports/*.md
+!reports/.gitkeep
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- Tests / coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
